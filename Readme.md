@@ -1,3 +1,5 @@
+# kaggle 2026年4月赛 rubbish pipeline
+
 ## Evaluation
 Submissions are evaluated on balanced accuracy between the predicted class and observed target.
 
